@@ -74,6 +74,9 @@ Beyond Phase 0 (`0001`–`0003`), the template definer needs:
   `add_lookup_value` (insert-if-missing) RPC + seed. Powers the pick-or-add
   fields (units, field names, enum values) in the template editor so engineers
   pick from a shared list or add a new value inline (saved immediately).
+- `supabase/migrations/0006_create_piece_fn.sql` — the `create_piece` RPC. The
+  server pins the as-poured design revision from the design itself and starts the
+  piece at status `in_production`. Powers the "New piece" template-driven editor.
 
 ## Dependencies
 

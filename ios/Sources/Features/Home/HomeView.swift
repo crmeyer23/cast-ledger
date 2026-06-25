@@ -60,6 +60,16 @@ struct HomeView: View {
             } label: {
                 Label("Product families", systemImage: "square.stack.3d.up")
             }
+            NavigationLink {
+                PieceFamilyPickerView(client: client)
+            } label: {
+                Label("New piece", systemImage: "shippingbox")
+            }
+            NavigationLink {
+                PiecesListView(client: client)
+            } label: {
+                Label("Pieces", systemImage: "list.bullet.rectangle")
+            }
         }
     }
 
